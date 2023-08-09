@@ -7,10 +7,11 @@ int main()
 	int num;
 	num = 2;
 
-	int a, b;
+	int a = 2;
+	int b = 10;
 
 	printf("%d %d", a, b);
 
-
+	
 	return 0;
 }

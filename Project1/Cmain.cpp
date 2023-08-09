@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main()
+{
+	// 자료형 이름;
+	// int : 4byte
+	int num;
+	num = 2;
+
+	int a, b;
+
+	printf("%d %d", a, b);
+
+
+	return 0;
+}

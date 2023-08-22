@@ -23,5 +23,29 @@
     <ClInclude Include="Day 1.h">
       <Filter>resource files</Filter>
     </ClInclude>
+    <ClInclude Include="Day 3.h">
+      <Filter>resource files</Filter>
+    </ClInclude>
+    <ClInclude Include="Day 2.h">
+      <Filter>resource files</Filter>
+    </ClInclude>
+    <ClInclude Include="Day 4.h">
+      <Filter>resource files</Filter>
+    </ClInclude>
+    <ClInclude Include="Day 5.h">
+      <Filter>resource files</Filter>
+    </ClInclude>
+    <ClInclude Include="Day 6.h">
+      <Filter>resource files</Filter>
+    </ClInclude>
+    <ClInclude Include="Day 7.h">
+      <Filter>resource files</Filter>
+    </ClInclude>
+    <ClInclude Include="Day 8(계산기).h">
+      <Filter>resource files</Filter>
+    </ClInclude>
+    <ClInclude Include="Day 9.h">
+      <Filter>resource files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
